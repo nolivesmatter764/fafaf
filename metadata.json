@@ -1,0 +1,5 @@
+{
+  "name": "Vision Tracker AI",
+  "description": "Real-time object detection and tracking using your camera.",
+  "requestFramePermissions": ["camera"]
+}
